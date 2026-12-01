@@ -1,5 +1,14 @@
 window.BLOG_FEED = [
   {
+    "id": "2026-12-01-how-to-plan-shopify-store-development-for-indian-brands-for-the-next-90-days",
+    "date": "Dec 2026",
+    "title": "How to plan Shopify store development for Indian brands for the next 90 days",
+    "excerpt": "How to plan Shopify store development for Indian brands for the next 90 days: steps, mistakes to avoid and a 30-day plan from Altmash.",
+    "tag": "Shopify Development",
+    "readTime": "5 min read",
+    "href": "/blog/2026-12-01-how-to-plan-shopify-store-development-for-indian-brands-for-the-next-90-days/"
+  },
+  {
     "id": "2026-11-30-website-development-in-2026-what-still-works-in-india",
     "date": "Nov 2026",
     "title": "Website development in 2026: what still works in India",
@@ -16,19 +25,10 @@ window.BLOG_FEED = [
     "tag": "Personal Brand",
     "readTime": "5 min read",
     "href": "/blog/2026-11-29-personal-brand-on-a-small-budget-where-to-start/"
-  },
-  {
-    "id": "2026-11-28-sales-process-for-small-businesses-in-india-a-practical-playbook-for-2026",
-    "date": "Nov 2026",
-    "title": "Sales process for small businesses in India: a practical playbook for 2026",
-    "excerpt": "Sales process for small businesses in India: a practical playbook for 2026: steps, mistakes to avoid and a 30-day plan from Altmash.",
-    "tag": "Sales",
-    "readTime": "5 min read",
-    "href": "/blog/2026-11-28-sales-process-for-small-businesses-in-india-a-practical-playbook-for-2026/"
   }
 ];
 window.BLOG_META = {
-  "archiveCount": 76,
-  "total": 79,
+  "archiveCount": 77,
+  "total": 80,
   "viewMore": "/blog/#archive"
 };
