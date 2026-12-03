@@ -1,5 +1,14 @@
 window.BLOG_FEED = [
   {
+    "id": "2026-12-04-wordpress-website-development-for-businesses-a-practical-playbook-for-2026",
+    "date": "Dec 2026",
+    "title": "WordPress website development for businesses: a practical playbook for 2026",
+    "excerpt": "WordPress website development for businesses: a practical playbook for 2026: steps, mistakes to avoid and a 30-day plan from Altmash.",
+    "tag": "WordPress Development",
+    "readTime": "5 min read",
+    "href": "/blog/2026-12-04-wordpress-website-development-for-businesses-a-practical-playbook-for-2026/"
+  },
+  {
     "id": "2026-12-02-android-app-development-on-a-small-budget-where-to-start",
     "date": "Dec 2026",
     "title": "Android app development on a small budget: where to start",
@@ -16,19 +25,10 @@ window.BLOG_FEED = [
     "tag": "Shopify Development",
     "readTime": "5 min read",
     "href": "/blog/2026-12-01-how-to-plan-shopify-store-development-for-indian-brands-for-the-next-90-days/"
-  },
-  {
-    "id": "2026-11-30-website-development-in-2026-what-still-works-in-india",
-    "date": "Nov 2026",
-    "title": "Website development in 2026: what still works in India",
-    "excerpt": "Website development in 2026: what still works in India — Altmash's practical guide with steps, mistakes to avoid, key metrics and a 30-day plan.",
-    "tag": "Website Development",
-    "readTime": "5 min read",
-    "href": "/blog/2026-11-30-website-development-in-2026-what-still-works-in-india/"
   }
 ];
 window.BLOG_META = {
-  "archiveCount": 78,
-  "total": 81,
+  "archiveCount": 79,
+  "total": 82,
   "viewMore": "/blog/#archive"
 };
